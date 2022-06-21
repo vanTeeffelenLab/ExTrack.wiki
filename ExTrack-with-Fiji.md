@@ -45,7 +45,9 @@ Choose Next twice. Then thresholds can be put. Add a threshold on the minimum tr
 
 In Advanced, you can select the number of sub-steps and the frame/window length of the method. A short frame length allow faster convergence at little extend of accuracy of parameters as long as diffusion is high enough. number of sub-steps should be 1 by default (no sub-steps) but can be set to 2 if transition rate per frame are more than 0.4. In a first time, we advise to keep Nb sub-steps to 1 and N frames to 6. See https://github.com/vanTeeffelenLab/ExTrack/wiki/Trade-off-for-fast-computing for more details.
 
-In Maximum likelihood estimate, One can perform model parameter fits by selecting "start estimation". If NaN appears it is most likely due to overflow (exponential of a too high number), one can try to only select short tracks to avoid this issue. Once the experimenters have an idea of the correct set of parameters, they can specify them in the "manual input" section. Parameters are:
+In `Maximum likelihood estimate`, One can perform model parameter fits by selecting `start estimation`. If NaN appears it is most likely due to overflow (exponential of a too high number), one can try to only select short tracks to avoid this issue (e.g. tracks of 6 positions). Once the experimenters have an idea of the correct set of parameters, they can specify them in the `manual input` section and potentially restart a fit which should work better.
+
+Parameters are:
 * Localization error: The standard deviation of the Gaussian localization uncertainty function.
 * Diffusion lengths for both states: The standard deviation of the Gaussian jump distances between sub-subsequent physical positions.
 * Fraction in diffusive state: The initial fraction in diffusive state for first positions of each track _F1_ which also corresponds to the global fraction in diffusive state as this implementation assumes steady-state (equilibrium of fractions).
