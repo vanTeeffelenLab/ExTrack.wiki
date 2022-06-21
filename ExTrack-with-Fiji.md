@@ -39,7 +39,7 @@ Click on Next 4 times (thresholds on spots can be performed if necessary). Choos
 
 Choose Next twice. Then thresholds can be put. Add a threshold on the minimum track length of 3 to 5 (a threshold on the maximal track length of 80 may also be required). Then Next and Next and Next.
 
-`Select an action` > `Compute ExTrack probabilities` and `Execute`:
+`Select an action` > `Compute ExTrack probabilities` and `Execute`. An ExTrack window will open in addition to the TrackMate window:
 
 ![image](https://user-images.githubusercontent.com/87198853/174900101-9b74f6fc-9c66-4677-9961-9da11ec8680d.png)
 
