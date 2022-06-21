@@ -12,6 +12,15 @@ Specify https://sites.imagej.net/TrackMate-ExTrack/ in the URL box of the new li
 
 ![image](https://user-images.githubusercontent.com/87198853/174695653-1b2b33dc-5f03-4853-96eb-2aed6beff551.png)
 
+Close Fiji and restart it to analyze data.
 
+# Get Started
 
-# Get started
+Open your movie of interest with Fiji. Choose Plugins > Tracking > Trackmate.
+
+![image](https://user-images.githubusercontent.com/87198853/174696129-88e3f495-5b16-4d1b-b44b-c6b6a138a7f9.png)
+
+You should obtain:
+
+![image](https://user-images.githubusercontent.com/87198853/174696186-028350aa-8e14-41ea-9e4e-14db6461ee90.png)
+
