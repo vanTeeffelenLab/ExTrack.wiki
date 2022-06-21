@@ -15,6 +15,7 @@ Close Fiji and restart it to analyze data.
 # Get Started
 
 Open your movie of interest with Fiji. Choose Plugins > Tracking > Trackmate.
+For more information on TrackMate, see https://imagej.net/plugins/trackmate/ .
 
 You should obtain:
 
