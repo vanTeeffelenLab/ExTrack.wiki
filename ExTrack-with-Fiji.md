@@ -3,8 +3,6 @@
 First, If not already done, Install Fiji from https://imagej.net/software/fiji/ 
 update Fiji by choosing Help > Update
 
-![image](https://user-images.githubusercontent.com/87198853/174695103-951b62d4-f6b5-4de5-af21-c7e693a27f8a.png)
-
 Wait for the updates and choose apply changes.
 
 Click on Manage update sites and choose add update site.
