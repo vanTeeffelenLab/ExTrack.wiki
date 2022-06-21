@@ -22,5 +22,29 @@ Open your movie of interest with Fiji. Choose Plugins > Tracking > Trackmate.
 
 You should obtain:
 
-![image](https://user-images.githubusercontent.com/87198853/174696186-028350aa-8e14-41ea-9e4e-14db6461ee90.png)
+![image](https://user-images.githubusercontent.com/87198853/174696320-37fef727-06a9-4efa-9478-7cf401cf0193.png)
+
+Choose Next.
+
+Select detector (LoG detector works fine to me). Then Next.
+
+Estimated object diameter should be around 0.5 um in case of single-molecule tracking (to be modified depending on the needs). 
+Select the adequate Quality Threshold depending on the pixel intensities in the movie (click on preview to check for the quality of the detection).
+
+![image](https://user-images.githubusercontent.com/87198853/174696999-dcc43817-01e5-48d4-8ef3-35abba5db45d.png)
+
+Click on Next 4 times (thresholds on spots can be performed if necessary). Choose Simple LAP Tracker and adequate numbers:
+
+![image](https://user-images.githubusercontent.com/87198853/174697472-fe172020-0741-4e09-a9e0-668dae62464e.png)
+
+Choose Next twice. Then thresholds can be put. Add a threshold on the minimum track length of 3 to 5 (a threshold on the maximal track length of 80 may also be required). Then Next and Next and Next.
+
+Select an action > Compute ExTrack probabilities and Execute:
+
+![image](https://user-images.githubusercontent.com/87198853/174698188-9c58c70b-fd79-4023-b258-9e87e2c40856.png)
+
+In Advanced, Set Nb sub-steps to 1 and N frames to 6. In Maximum likelihood estimate, select start estimation.
+
+
+
 
