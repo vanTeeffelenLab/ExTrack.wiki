@@ -41,7 +41,7 @@ Choose Next twice. Then thresholds can be put. Add a threshold on the minimum tr
 
 Select an action > Compute ExTrack probabilities and Execute:
 
-![image](https://user-images.githubusercontent.com/87198853/174698188-9c58c70b-fd79-4023-b258-9e87e2c40856.png)
+![image](https://user-images.githubusercontent.com/87198853/174900101-9b74f6fc-9c66-4677-9961-9da11ec8680d.png)
 
 In Advanced, Set Nb sub-steps to 1 and N frames to 6. In Maximum likelihood estimate, select start estimation.
 
