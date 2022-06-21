@@ -16,8 +16,6 @@ Close Fiji and restart it to analyze data.
 
 Open your movie of interest with Fiji. Choose Plugins > Tracking > Trackmate.
 
-![image](https://user-images.githubusercontent.com/87198853/174696129-88e3f495-5b16-4d1b-b44b-c6b6a138a7f9.png)
-
 You should obtain:
 
 ![image](https://user-images.githubusercontent.com/87198853/174696320-37fef727-06a9-4efa-9478-7cf401cf0193.png)
