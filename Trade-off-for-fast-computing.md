@@ -6,7 +6,7 @@ $m = 2$
 
 ![image](https://user-images.githubusercontent.com/87198853/174852667-36a98301-71c0-4325-8b54-eecd84a023bb.png)
 
-To save computational time, we recommend to initially run ExTrack with low values of $u$ and $m$ and then to increase $u$ if model predictions suggest high transition rates or $m$ for low predicted diffusion lengths. Specifically, we suggest to make the following adjustments: 
-If localization error is negligible, for instance if there is no immobile state and all $d_i >$ 2 or 3 $\sigma$, window length $m$ can be set to its minimal value of 1. Similarly, a $m = 1$ should perform alright when there is one immobile state and all diffusive states have large $d_i$ ($>5$). In such cases, multiple sub-steps can be used at little computational cost.
-More generally, if predicted transition rates are larger than $0.4~\Delta t^{-1}$ but localization error not negligible, we suggest increasing $u$ to 2 for most accurate estimates (Fig.~S\ref{supfig:1substep} vs Fig.~\ref{fig:1}f).
-In the hardest cases of small $d^*\lesssim2$ and high transition rates ($\gtrsim 0.4$), we recommend using $u=2$ and $m\geq8$. 
+To save computational time, we recommend to initially run ExTrack with low values of _u_ and _m_ and then to increase _u_ if model predictions suggest high transition rates or $m$ for low predicted diffusion lengths. Specifically, we suggest to make the following adjustments: 
+If localization error is negligible, for instance if there is no immobile state and all diffusion lengths _d_ > 2 or 3 _σ_ (localization error), window length _m_ can be set to its minimal value of 1. Note that here the diffusion length d equals sqrt(2*_D_*Δ_t_) with _D_ the diffusion coefficient and Δ_t_ the time step. Similarly, a _m_ = 1 should perform alright when there is one immobile state and all diffusive states have large _d_ (> 5 _σ_). In such cases, multiple sub-steps can be used at little computational cost.
+More generally, if predicted transition rates are larger than 0.4 / Δ_t_ but localization error not negligible, we suggest increasing _u_ to 2 for most accurate estimates.
+In the hardest cases of small _d_ < 2 _σ_$ and high transition rates ($> 0.4$), we recommend using _u_ = 2 and _m_ > 8. 
