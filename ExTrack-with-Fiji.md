@@ -58,5 +58,6 @@ The user can then click on `compute probabilities`. State probabilities can then
 
 ![image](https://user-images.githubusercontent.com/87198853/174909256-17d777f5-d76f-4f51-a5f4-ed2bedd955b7.png)
 
+`Show entire tracks` can also be replaced by `Show tracks backward in time` with `fade range` of for instance 60 to get a better sens of the temporality of tracks.
 
 
