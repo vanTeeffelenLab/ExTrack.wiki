@@ -8,7 +8,7 @@ Wait for the updates and choose apply changes.
 Click on Manage update sites and choose add update site.
 Specify https://sites.imagej.net/TrackMate-ExTrack/ in the URL box of the new line.
 
-![image](https://user-images.githubusercontent.com/87198853/174695653-1b2b33dc-5f03-4853-96eb-2aed6beff551.png)
+![image](https://user-images.githubusercontent.com/87198853/174900328-a1ec56ce-3d3f-4c69-ad0d-6a5ceea052fb.png)
 
 Close Fiji and restart it to analyze data.
 
