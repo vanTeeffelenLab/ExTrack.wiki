@@ -54,7 +54,7 @@ Parameters are:
 * Probability of unbinding: probability of unbinding _pu_ which can be turned to transition rate _ru_ per step by computing _ru_ = - log(1 - _pu_)
 the binding rate can then be computed as such: _rb_ = _ru_ * (1 - _F1_) / _F1_
 
-The user can then click on `compute probabilities`. State probabilities can then be displayed. In the TrackMate window, click twice on the <== box to come back to the "display options" panel. In the box `color tracks by:` select `probability diffusive`
+The user can then click on `compute probabilities`. State probabilities can then be displayed. In the TrackMate window, click twice on the ` <== ` box to come back to the `display options` panel. In the box `color tracks by:` select `probability diffusive`
 
 ![image](https://user-images.githubusercontent.com/87198853/174909256-17d777f5-d76f-4f51-a5f4-ed2bedd955b7.png)
 
