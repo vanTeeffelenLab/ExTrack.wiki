@@ -7,6 +7,7 @@ ExTrack is a method to detemine kinetics of particles able to transition between
 * Multi-plateform: ExTrack is available both as a python package and as a tool integrated to the Trackmate plugin in Fiji. [v](https://imagej.net/plugins/trackmate/).
 * Fast computation: The introduction of a user-defined window where all possible sequences of states are considered allow ExTrack to do accurate parameter estimates with fast computation time. Outside the window, possible states are averaged according to their respective probabilities. 
 * Multi-state analyses: ExTrack works in principle for any number of states. However, computation time increases with number of states and a trade-off between number of state and window length has to be found. See 
+* .....
 
 # How to cite ExTrack
 
