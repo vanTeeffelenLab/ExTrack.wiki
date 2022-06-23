@@ -1,4 +1,3 @@
-
 # Installation from this GitHub repository
 
 ## From Unix/Mac:
@@ -20,6 +19,4 @@ Need to install git if not already installed.
 `cd ExTrack-python3`
 
 `python setup.py install` from the ExTrack-python3 directory
-
-# Get started
 
