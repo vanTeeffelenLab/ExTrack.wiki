@@ -40,7 +40,10 @@ Output:
 
 - params: list of parameters to fit.
 
-## Types of localization errors which can be specified throught the LocErr_type argument:
+## The LocErr_type argument:
+
+The LocErr_type argument allows to create a list of parameters that is most suited to the experiments: If None Localization error will not be considered as a parameter and thus won't be fitted. In this specific case, the user will have to use input_LocErr in the fitting function to inform the model about localization error for each peak (See below). 
+
 - LocErr_type = 1: For a single localization error parameter, all spatial dimensions will use the same localization error.
 - LocErr_type = 2: For a localization error parameter for each dimension. Localization error parameter for dim i will be 'LocErr'+str(i).
 - LocErr_type = 3: For a shared localization error for x and y dims (the 2 first dimensions) and another for z dimension. The z dimension has to be the 3rd in the input tracks.
