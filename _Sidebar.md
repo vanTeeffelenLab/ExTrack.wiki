@@ -1,3 +1,7 @@
+@settings {
+  font-size: 100;
+}
+
 # Overview
  - [Home](https://github.com/vanTeeffelenLab/ExTrack/wiki)
 # ExTrack with Python
