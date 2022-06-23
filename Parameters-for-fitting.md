@@ -49,3 +49,23 @@ The LocErr_type argument allows to create a list of parameters that is most suit
 - LocErr_type = 3: For a shared localization error for x and y dims (the 2 first dimensions) and another for z dimension. The z dimension has to be the 3rd in the input tracks.
 - LocErr_type = 4: Can be used when the user has a measurement of the peak quality which is not exactly the localization error. It will draw an affine relationship between localization error according to ExTrack and the peak-wise input specified with input_LocErr (an estimate of localization error/quality of peak/signal to noise ratio, etc).
 - LocErr_type = None: For no localization error fits, localization error is then directly assumed from a prior peak-wise estimate of localization error specified in input_LocErr.
+
+## Parameter fitting using param_fitting
+
+Once they have been instanciated, parameters can be fitted using extrack.tracking.param_fitting
+
+arguments:
+- all_tracks: dictionary describing the tracks with track length as keys (number of time positions, e.g. '23') of 3D arrays: dim 0 = track, dim 1 = time position, dim 2 = x, y position. This means 15 tracks of 7 time points in 2D will correspond to an array of shape [15,7,2]. 
+- dt: time in between frames (s).
+- params: Parameters previously instanciated.
+- nb_states: number of states. estimated_vals, min_values, max_values should be changed accordingly to describe all states and transitions.
+- nb_substeps: number of considered transition steps in between consecutive 2 positions.
+- frame_len: number of frames for which the probability is perfectly computed. See method of the paper for more details.
+- verbose: if 1, print the intermediate values for each iteration of the fit.
+- steady_state: True if tracks are considered at steady state (fractions independent of time), this is most likely not true as tracks join and leave the FOV.
+- workers: number of workers used for the fitting, allows to speed up computation. Do not work from windows at the moment.
+- cell_dims: dimension limits (um) (default [1], can also be [1,2] for instance).
+- input_LocErr: Must be None if fitting localization error. If the user aims to imput localization error infered from a prior method based of peak shape, input_LocErr must be a dictionary of same format than all_tracks (dict with number of time positions as keys (ex. '23') of 3D arrays: dim 0 = track, dim 1 = time step, dim 2 = spatial dimensions). input_LocErr can be extracted from tables/csv or trackmate xml files just like all_tracks using the readers functions (https://github.com/vanTeeffelenLab/ExTrack/wiki/Loading-data-sets).
+
+outputs:
+- model_fit: lmfit model 
