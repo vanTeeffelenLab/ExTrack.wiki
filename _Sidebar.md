@@ -1,7 +1,7 @@
 ## Overview
  - [Home](https://github.com/vanTeeffelenLab/ExTrack/wiki)
 ## ExTrack with Python
-  * [ExTrack with Python](https://github.com/vanTeeffelenLab/ExTrack/wiki/ExTrack-with-python)
+  * [ExTrack with Python](https://github.com/vanTeeffelenLab/ExTrack/wiki/Installation)
   * [Loading data sets](https://github.com/vanTeeffelenLab/ExTrack/wiki/Loading-data-sets)
   * [Parameters for Fitting](https://github.com/vanTeeffelenLab/ExTrack/wiki/Parameters-for-fitting)
   * [Trade-off for fast computing](https://github.com/vanTeeffelenLab/ExTrack/wiki/Trade-off-for-fast-computing)
