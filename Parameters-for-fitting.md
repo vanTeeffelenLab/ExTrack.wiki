@@ -68,4 +68,10 @@ arguments:
 - input_LocErr: Must be None if fitting localization error. If the user aims to imput localization error infered from a prior method based of peak shape, input_LocErr must be a dictionary of same format than all_tracks (dict with number of time positions as keys (ex. '23') of 3D arrays: dim 0 = track, dim 1 = time step, dim 2 = spatial dimensions). input_LocErr can be extracted from tables/csv or trackmate xml files just like all_tracks using the readers functions (see https://github.com/vanTeeffelenLab/ExTrack/wiki/Loading-data-sets).
 
 outputs:
-- model_fit: lmfit model 
+- model_fit: lmfit model
+
+model_fit has the class `MinimizerResult` from the package `lmfit` (see https://github.com/lmfit/lmfit-py fro more details)
+
+model_fit has interesting attributes:
+model_fit.params: the most likely set of parameters found by the fitting method
+model_fit.residual: the likelihood of the model for the best set of parameters (highest likelihood)
