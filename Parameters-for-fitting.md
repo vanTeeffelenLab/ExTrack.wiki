@@ -65,7 +65,7 @@ arguments:
 - steady_state: True if tracks are considered at steady state (fractions independent of time), this is most likely not true as tracks join and leave the FOV.
 - workers: number of workers used for the fitting, allows to speed up computation. Do not work from windows at the moment.
 - cell_dims: dimension limits (um) (default [1], can also be [1,2] for instance).
-- input_LocErr: Must be None if fitting localization error. If the user aims to imput localization error infered from a prior method based of peak shape, input_LocErr must be a dictionary of same format than all_tracks (dict with number of time positions as keys (ex. '23') of 3D arrays: dim 0 = track, dim 1 = time step, dim 2 = spatial dimensions). input_LocErr can be extracted from tables/csv or trackmate xml files just like all_tracks using the readers functions (https://github.com/vanTeeffelenLab/ExTrack/wiki/Loading-data-sets).
+- input_LocErr: Must be None if fitting localization error. If the user aims to imput localization error infered from a prior method based of peak shape, input_LocErr must be a dictionary of same format than all_tracks (dict with number of time positions as keys (ex. '23') of 3D arrays: dim 0 = track, dim 1 = time step, dim 2 = spatial dimensions). input_LocErr can be extracted from tables/csv or trackmate xml files just like all_tracks using the readers functions (see https://github.com/vanTeeffelenLab/ExTrack/wiki/Loading-data-sets).
 
 outputs:
 - model_fit: lmfit model 
