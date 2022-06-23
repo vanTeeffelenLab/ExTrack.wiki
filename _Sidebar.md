@@ -1,4 +1,4 @@
-  - [Home](https://github.com/vanTeeffelenLab/ExTrack/wiki)
+ - [Home](https://github.com/vanTeeffelenLab/ExTrack/wiki)
   - [ExTrack with Python](https://github.com/vanTeeffelenLab/ExTrack/wiki/ExTrack-with-python)
     *   [Loading data sets](https://github.com/vanTeeffelenLab/ExTrack/wiki/Loading-data-sets)
     *   [Parameters for Fitting](https://github.com/vanTeeffelenLab/ExTrack/wiki/Parameters-for-fitting)
