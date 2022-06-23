@@ -20,3 +20,7 @@ Need to install git if not already installed.
 
 `python setup.py install` from the ExTrack directory
 
+# From pip
+
+`pip install extrack`
+
