@@ -6,7 +6,7 @@
 
 `git clone https://github.com/FrancoisSimon/ExTrack-python3.git`
 
-`cd ExTrack-python3`
+`cd ExTrack`
 
 `sudo python setup.py install`
 
@@ -18,5 +18,5 @@ Need to install git if not already installed.
 
 `cd ExTrack-python3`
 
-`python setup.py install` from the ExTrack-python3 directory
+`python setup.py install` from the ExTrack directory
 
