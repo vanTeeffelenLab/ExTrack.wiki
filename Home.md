@@ -6,9 +6,12 @@ ExTrack is a method to detemine kinetics of particles able to transition between
 
 * Multi-plateform: ExTrack is available both as a python package and as a tool integrated to the Trackmate plugin in Fiji. [v](https://imagej.net/plugins/trackmate/).
 * Fast computation: The introduction of a user-defined window where all possible sequences of states are considered allow ExTrack to do accurate parameter estimates with fast computation time. Outside the window, possible states are averaged according to their respective probabilities. 
-* Multi-state analyses: ExTrack works in principle for any number of states. However, computation time increases with number of states and a trade-off between number of state and window length has to be found. See 
-* .....
-
+* Multi-state analyses: ExTrack works in principle for any number of states. However, computation time increases with number of states and a trade-off between number of state and window length has to be found. See https://github.com/vanTeeffelenLab/ExTrack/wiki/Trade-off-for-fast-computing for more details. 
+* Treat localization error as a parameter or an input: Localization error can be a unique or multiple parameters for each spatial dimensions. It can also be specified for each peak based on a prior method. See https://github.com/vanTeeffelenLab/ExTrack/wiki/Parameters-for-fitting for more information.
+* Multi-task: Can perform parameter fitting at the population, single-molecule probabilistic state annotation, position-refinement when particles are immobile (or moving slowly) and state duration histogram to detect deviation from time independent markovian transitions.
+* Gives correct parameter estimations for a wide range of parameters.
+* Robust to deviations from initial model assumptions.
+ 
 # How to cite ExTrack
 
 to be seen when available in bioaRxiv
