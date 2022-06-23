@@ -36,6 +36,10 @@ arguments:
 - slope_offsets_estimates: If LocErr_type = 4, list of Initial guesses for the slope and offset where the peak-wise proxi for localization error input_LocErr is linked to the actual localization error such that: localization error = slope * input_LocErr + offset.
 )
 
+Output:
+
+- params: list of parameters to fit.
+
 Types of localization errors which can be specified throught the LocErr_type argument:
 - LocErr_type = 1: For a single localization error parameter, all spatial dimensions will use the same localization error.
 - LocErr_type = 2: For a localization error parameter for each dimension. Localization error parameter for dim i will be 'LocErr'+str(i).
