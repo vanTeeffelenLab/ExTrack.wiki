@@ -1,21 +1,33 @@
 Users can load their own data sets using one of the following reader functions. In addition to the necessary information that is to be specified to buid tracks, the reader functions can also parse optional informations at the peak level such as localization error estimates or peak quality.
 
-## load TrackMate xml files
+## Load TrackMate xml files
 
 If files are saved from trackmate using the trackmate xml format, load tracks with the function extrack.readers.read_trackmate_xml
 
-arguments:
+### Function extrack.readers.read_trackmate_xml
+
+Arguments:
 - path: path to the data in the trackmate xml format.
 - lengths: track lengths considered (default value = np.arange(5,16)).
 - dist_th: maximal distance between consecutive time points (default value = 0.3).
 - start_frame: first frame to consider (default value = 0).
 - remove_no_disp: If True, removes tracks that show absolutly no displacements as most likely arising from wrong peak detection.
-- opt_metrics_names: otional values to keep track of (default value = [], can be ['pred_0', 'pred_1'] for instance),
+- opt_metrics_names: list of otional values to keep track of (default value = [], can be ['pred_0', 'pred_1'] for instance), Is especially important if the user aims to use localization errors computed from peak shape.
 - opt_metrics_types: type of the optional values (default value = None, will assume 'float64' type if None).
 
-the function extrack.readers.read_table can be used if files are saved as pickle, csv or other table format with column headers and where each line represents a peak, and each column a property of peaks (at least the x and y positions, the frame number and the track ID).
+Outputs:
+- all_tracks: dictionary describing the tracks with track length as keys (number of time positions, e.g. '23') of 3D arrays: dim 0 = track, dim 1 = time position, dim 2 = x, y position.
+- all_frames: dictionary descibing the frame numbers of each peak of all tracks with track length as keys (number of time positions, e.g. '23') of 2D arrays: dim 0 = track, dim 1 = time position.
+- optional_metrics: dictionary describing the optional metrics specified by opt_metrics_names for each peak of all tracks with the same format as the other outputs, track length as keys (number of time positions, e.g. '23') of 3D arrays: dim 0 = track, dim 1 = time position, dim 2 = optional metrics (same length as the length of the list opt_metrics_names).
 
-arguments:
+
+## Load csv files (or other tables)
+
+The function extrack.readers.read_table can be used if files are saved as pickle, csv or other table format with column headers and where each line represents a peak, and each column a property of peaks (at least the x and y positions, the frame number and the track ID).
+
+### Function extrack.readers.read_table
+
+Arguments:
 - path: path to the data in the trackmate xml format.
 - lengths: track lengths considered (default value = np.arange(5,16)).
 - dist_th: maximal distance between consecutive time points (default value = 0.3).
@@ -25,5 +37,10 @@ arguments:
 - opt_colnames: List of additional metrics to collect from the file, e.g. ['QUALITY', 'ID'],(default value = []).
 - remove_no_disp: If True, removes tracks that show absolutly no displacements as most likely arising from wrong peak detection.
 
-## load csv files (or other tables)
+Outputs:
+- all_tracks: dictionary describing the tracks with track length as keys (number of time positions, e.g. '23') of 3D arrays: dim 0 = track, dim 1 = time position, dim 2 = x, y position.
+- all_frames: dictionary descibing the frame numbers of each peak of all tracks with track length as keys (number of time positions, e.g. '23') of 2D arrays: dim 0 = track, dim 1 = time position.
+- optional_metrics: dictionary describing the optional metrics specified by opt_colnames for each peak of all tracks with the same format as the other outputs, track length as keys (number of time positions, e.g. '23') of 3D arrays: dim 0 = track, dim 1 = time position, dim 2 = optional metrics (same length as the length of the list opt_colnames).
+
+
 
