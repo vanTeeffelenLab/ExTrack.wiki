@@ -1,6 +1,6 @@
 The following function allows to compute state probabilities for each track at every time points given the parameters of the model.
 
-### Function extrack.tracking.predict_Bs
+### Function `extrack.tracking.predict_Bs`
 
 ```python
 pred_Bs = extrack.tracking.predict_Bs(all_tracks,
