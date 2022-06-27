@@ -17,8 +17,7 @@ outputs:
 
 - model_fit: lmfit model
 
-This function allows to fit instanciated parameters `params` to a `nb_states`-model. `params` and `nb_states` must match for relevant fits.
-The more states, the longer convergeance may take. Slow increase of the likelihood can lead to premature stop of the fitting function. One can thus fit the parameters several times by replacing `params` with `model_fit.params` until convergeance is reached.
+model_fit contains several interesting methods such as `model_fit.params` the set of parameters maximizing the likelihood of the data set. `model_fit.residual` allows to see the maximum likelihood.
 
 ```python
 model_fit = extrack.tracking.param_fitting(all_tracks,
@@ -34,3 +33,7 @@ model_fit = extrack.tracking.param_fitting(all_tracks,
                                            method = 'powell',
                                            steady_state = False)
 ```
+
+
+This function allows to fit instanciated parameters `params` to a `nb_states`-model. `params` and `nb_states` must match for relevant fits.
+The more states, the longer convergeance may take. Slow increase of the likelihood can lead to premature stop of the fitting function. One can thus fit the parameters several times by replacing `params` with `model_fit.params` until convergeance is reached.
