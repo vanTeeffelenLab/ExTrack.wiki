@@ -8,5 +8,11 @@
   * [Instanciating parameters](https://github.com/vanTeeffelenLab/ExTrack/wiki/Parameters-for-fitting)
   * [Fitting parameters](https://github.com/vanTeeffelenLab/ExTrack/wiki/Fitting)
   * [Trade-off for fast computing](https://github.com/vanTeeffelenLab/ExTrack/wiki/Trade-off-for-fast-computing)
+  * [Probabilistic state annotation](https://github.com/vanTeeffelenLab/ExTrack/wiki/Probabilistic-state-annotation)
+  * [Histograms of state duration](https://github.com/vanTeeffelenLab/ExTrack/wiki/Histograms-of-state-duration)
+  * [Position refinement](https://github.com/vanTeeffelenLab/ExTrack/wiki/Position-refinement)
+
 ## ExTrack with Fiji
   - [ExTrack with Fiji](https://github.com/vanTeeffelenLab/ExTrack/wiki/ExTrack-with-Fiji)
+
+https://github.com/vanTeeffelenLab/ExTrack/wiki/Histograms-of-state-duration
