@@ -17,17 +17,5 @@ outputs:
 
     model_fit: lmfit model
 
-
-` "model_fit = extrack.tracking.param_fitting(all_tracks = all_tracks,\n",
-    "                                          dt = dt,\n",
-    "                                          params = params,\n",
-    "                                          nb_states = 2,\n",
-    "                                          nb_substeps = 1,\n",
-    "                                          cell_dims = [1],\n",
-    "                                          frame_len = 4,\n",
-    "                                          verbose = 0,\n",
-    "                                          workers = 1, # increase the number of CPU workers for faster computing, do not work on windows or mac (keep to 1)\n",
-    "                                          input_LocErr = None,\n",
-    "                                          steady_state = False,\n",
-    "                                          )\n",`
-
+This function allows to fit instanciated parameters `params` to a `nb_states`-model. `params` and `nb_states` must match for relevant fits.
+The more states, the longer convergeance may take. Slow increase of the likelihood can lead to premature stop of the fitting function. One can thus fit the parameters several times by replacing `params` with `model_fit.params` until convergeance is reached.
