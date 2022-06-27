@@ -21,16 +21,16 @@ This function allows to fit instanciated parameters `params` to a `nb_states`-mo
 The more states, the longer convergeance may take. Slow increase of the likelihood can lead to premature stop of the fitting function. One can thus fit the parameters several times by replacing `params` with `model_fit.params` until convergeance is reached.
 
 ```python
-    model_fit = extrack.tracking.param_fitting(all_tracks,
-                                               dt
-                                               params = None,
-                                               cell_dims = [100],
-                                               nb_substeps = 1,
-                                               nb_states = 2,
-                                               frame_len = 4,
-                                               verbose = 0,
-                                               workers = 1,
-                                               input_LocErr = None,
-                                               method = 'powell',
-                                               steady_state = False)
+model_fit = extrack.tracking.param_fitting(all_tracks,
+                                           dt
+                                           params = None,
+                                           cell_dims = [100],
+                                           nb_substeps = 1,
+                                           nb_states = 2,
+                                           frame_len = 4,
+                                           verbose = 0,
+                                           workers = 1,
+                                           input_LocErr = None,
+                                           method = 'powell',
+                                           steady_state = False)
 ```
