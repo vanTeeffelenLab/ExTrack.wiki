@@ -4,7 +4,7 @@ Users can load their own data sets using one of the following reader functions. 
 
 If files are saved from trackmate using the trackmate xml format, load tracks with the function extrack.readers.read_trackmate_xml
 
-### `Function extrack.readers.read_trackmate_xml`
+### Function `extrack.readers.read_trackmate_xml`
 
 Arguments:
 - `path`: path to the data in the trackmate xml format.
