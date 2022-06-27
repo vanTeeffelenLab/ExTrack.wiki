@@ -13,7 +13,7 @@ Arguments:
 - LocErr: float or 1D array of localization error values in x, y and z (even if not used), (default value: np.array([0.02, 0.02, 0.04]))
 - Ds: 1D array of diffusion coefficient for each state from state 0 to N-1 (default value: np.array([0,0.25])),
 initial_fractions: 1D array of diffusion coefficient for each state from state 0 to N-1 (default value: np.array([0,0.25])),
-- TrMat: Squared matrix (array) of transition rates per steps elements with TrMat[i,j] = transition rate for state i to j, k_{ij}. TrMat[i,i] are not used.  (default value: np.array([[0.9,0.1],[0.1,0.9]])),
+- TrMat: Squared matrix (array) of transition rates per steps elements with TrMat[i,j] = transition rate for state i to j, k_{ij}. TrMat[i,i] are not used.  (default value: np.array(\[[0.9,0.1],[0.1,0.9]])),
 - nb_dims: Simulations are performed in 3D but nb_dims specified the number of dimensions for the outputs. (default value: 2, it will keep the 2 first dims x and y),
 - LocErr_std: Normalized standard deviation of localization error (coef of variation).
 - pBL: probability of bleaching per step.
