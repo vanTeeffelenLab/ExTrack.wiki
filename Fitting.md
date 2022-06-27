@@ -2,8 +2,8 @@
 
 arguments:
 
-    - all_tracks: dictionary describing the tracks with track length as keys (number of time positions, e.g. '23') of 3D arrays: dim 0 = track, dim 1 = time position, dim 2 = x, y position. This means 15 tracks of 7 time points in 2D will correspond to an array of shape [15,7,2].
-    - dt: time in between frames.
+- all_tracks: dictionary describing the tracks with track length as keys (number of time positions, e.g. '23') of 3D arrays: dim 0 = track, dim 1 = time position, dim 2 = x, y position. This means 15 tracks of 7 time points in 2D will correspond to an array of shape [15,7,2].
+- dt: time in between frames.
     - params: Parameters previously instanciated.
     - nb_states: number of states. estimated_vals, min_values, max_values should be changed accordingly to describe all states and transitions.
     nb_substeps: number of considered transition steps in between consecutive 2 positions.
