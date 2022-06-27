@@ -4,16 +4,16 @@ Users can load their own data sets using one of the following reader functions. 
 
 If files are saved from trackmate using the trackmate xml format, load tracks with the function extrack.readers.read_trackmate_xml
 
-### Function extrack.readers.read_trackmate_xml
+### `Function extrack.readers.read_trackmate_xml`
 
 Arguments:
-- path: path to the data in the trackmate xml format.
-- lengths: track lengths considered (default value = np.arange(5,40)).
-- dist_th: maximal distance between consecutive time points (default value = 0.5).
-- frames_boundaries : list of first and last frames to consider (default value = 0).
-- remove_no_disp: If True, removes tracks that show absolutly no displacements as most likely arising from wrong peak detection.
-- opt_metrics_names: list of optional values to keep track of (default value = [], can be ['pred_0', 'pred_1'] for instance), Is especially important if the user aims to use localization errors computed from peak shape.
-- opt_metrics_types: type of the optional values (default value = None, will assume 'float64' type if None).
+- `path`: path to the data in the trackmate xml format.
+- `lengths`: track lengths considered (default value = np.arange(5,40)).
+- `dist_th`: maximal distance between consecutive time points (default value = 0.5).
+- `frames_boundaries `: list of first and last frames to consider (default value = 0).
+- `remove_no_disp`: If True, removes tracks that show absolutly no displacements as most likely arising from wrong peak detection.
+- `opt_metrics_names`: list of optional values to keep track of (default value = [], can be ['pred_0', 'pred_1'] for instance), Is especially important if the user aims to use localization errors computed from peak shape.
+- `opt_metrics_types`: type of the optional values (default value = None, will assume 'float64' type if None).
 
 Outputs:
 - all_tracks: dictionary describing the tracks with track length as keys (number of time positions, e.g. '23') of 3D arrays: dim 0 = track, dim 1 = time position, dim 2 = x, y position.
