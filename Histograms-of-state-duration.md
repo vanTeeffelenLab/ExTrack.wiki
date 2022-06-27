@@ -1,19 +1,49 @@
+### Function extrack.histograms.len_hist
+
+```python
+len_hist(all_tracks,
+         params, 
+         dt, 
+         cell_dims=[0.5,None,None], 
+         nb_states=2, 
+         max_nb_states = 500,
+         workers = 1,
+         nb_substeps=1,
+         input_LocErr = None
+         )
+```
+Arguments:
 
 
-Function extrack.visualization.visualize_states_durations
+### Function extrack.visualization.visualize_states_durations
 
-arguments:
+```python
+
+hists = extrack.visualization.visualize_states_durations(all_tracks,
+                                                         params = params,
+                                                         dt = dt,
+                                                         cell_dims = [1],
+                                                         nb_states = 2,
+                                                         max_nb_states = 200,
+                                                         workers = 1,
+                                                         long_tracks = True,
+                                                         nb_steps_lim = 20,
+                                                         steps = False)
+```
+
+Arguments:
 
 - all_tracks: dictionary describing the tracks with track length as keys (number of time positions, e.g. '23') of 3D arrays: dim 0 = track, dim 1 = time position, dim 2 = x, y position. This means 15 tracks of 7 time points in 2D will correspond to an array of shape [15,7,2].
 - params: lmfit parameters used for the model. can be extracted from the model using model_fit.params.
 - dt: time in between frames.
 - cell_dims: dimension limits (um).
+- workers: number of workers for multi-threading (only use with linux, not working properly with Mac or Windows)
 - max_nb_states: maximum number of sequences kept (most likely sequences).
 - nb_steps_lim: upper limit of the plot in the x axis (number of steps)
 - long_tracks: if True only selects tracks longer than nb_steps_lim
 - steps: x axis in seconds if False or in number of steps if False.
 
-outputs:
+Outputs:
 
 - 2D array of state probabilistic occurence. (dim 0: state duration from 1 to `max_nb_states`, dim 1: state) 
 - plot of all tracks (preferencially input a single movie)
