@@ -35,8 +35,8 @@ Outputs:
 ```python
 
 hists = extrack.visualization.visualize_states_durations(all_tracks,
-                                                         params = params,
-                                                         dt = dt,
+                                                         params,
+                                                         dt,
                                                          cell_dims = [1],
                                                          nb_states = 2,
                                                          max_nb_states = 200,
