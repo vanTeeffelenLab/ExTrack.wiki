@@ -22,15 +22,15 @@ The more states, the longer convergeance may take. Slow increase of the likeliho
 
 ```python
     model_fit = extrack.tracking.param_fitting(all_tracks,
-                                               params = params,
-                                               dt = dt,
+                                               dt
+                                               params = None,
                                                cell_dims = [100],
                                                nb_substeps = 1,
                                                nb_states = 2,
                                                frame_len = 4,
                                                verbose = 0,
                                                workers = 1,
-                                               input_LocErr = all_sigmas,
+                                               input_LocErr = None,
                                                method = 'powell',
                                                steady_state = False)
 ```
