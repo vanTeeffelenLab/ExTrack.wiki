@@ -14,5 +14,3 @@
 
 ## ExTrack with Fiji
   - [ExTrack with Fiji](https://github.com/vanTeeffelenLab/ExTrack/wiki/ExTrack-with-Fiji)
-
-https://github.com/vanTeeffelenLab/ExTrack/wiki/Histograms-of-state-duration
