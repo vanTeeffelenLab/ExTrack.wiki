@@ -19,3 +19,12 @@ outputs:
 
 This function allows to fit instanciated parameters `params` to a `nb_states`-model. `params` and `nb_states` must match for relevant fits.
 The more states, the longer convergeance may take. Slow increase of the likelihood can lead to premature stop of the fitting function. One can thus fit the parameters several times by replacing `params` with `model_fit.params` until convergeance is reached.
+
+    pred_Bs = extrack.tracking.predict_Bs(all_tracks,
+                                  dt = dt,
+                                  params = params,
+                                  cell_dims=[1],
+                                  nb_states=2,
+                                  frame_len=8,
+                                  workers = 1,
+                                  input_LocErr = input_LocErr)
