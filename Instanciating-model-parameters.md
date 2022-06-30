@@ -1,3 +1,5 @@
+As we will see in this section, parameters can vary depending on the aims or the experimenter and the available data. Notably, one can treat localization error as a parameter (for all dimensions or for each dimension) or as an input for each time point of each track previously computed based on peak shape. These can be done
+
 ## Using `extrack.tracking.get_params`:
 
 ``` python
