@@ -12,6 +12,7 @@ model_fit = extrack.tracking.param_fitting(all_tracks,
                                            frame_len = 4,
                                            verbose = 0,
                                            workers = 1,
+                                           Matrix_type = 1,
                                            input_LocErr = None,
                                            method = 'powell',
                                            steady_state = False)
@@ -26,7 +27,8 @@ Arguments:
 - `frame_len`: number of frames for which the probability is perfectly computed. See method of the paper for more details.
 - `verbose`: if 1, print the intermediate values for each iteration of the fit.
 - `steady_state`: True if tracks are considered at steady state (fractions independent of time), this is most likely not true as tracks join and leave the FOV.
-- `workers`: number of workers used for the fitting, allows to speed up computation. Do not work from windows at the moment.
+- `workers`: number of workers used for the fitting, allows to speed up computation. Do not work from windows or Mac OS at the moment.
+- `Matrix_type`: return transitions rates assuming the following relationship between transition rate per time step k, transition probability p and number of sub-steps u: k = p if `Matrix_type = 0`, k = (1 - exp(-p * u))/u if `Matrix_type = 1`, using the generator matrix assumption if `Matrix_type = 2`.
 - `cell_dims`: dimension limits (um) (default [1], can also be [1,2] for instance).
 - `input_LocErr`: Must be None if fitting localization error. If the user aims to imput localization error infered from a prior method based of peak shape, input_LocErr must be a dictionary of same format than all_tracks (dict with number of time positions as keys (ex. '23') of 3D arrays: dim 0 = track, dim 1 = time step, dim 2 = spatial dimensions). input_LocErr can be extracted from tables/csv or trackmate xml files just like all_tracks using the readers functions (see https://github.com/vanTeeffelenLab/ExTrack/wiki/Loading-data-sets).
 
