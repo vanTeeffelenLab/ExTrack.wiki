@@ -27,4 +27,4 @@ In `color tracks by`, scroll to the top of the list and scroll down to find the 
 
 ![image](https://user-images.githubusercontent.com/87198853/180457396-870281be-3851-42ea-a455-de996fc11a4c.png)
 
-The resulting overlay can be saved by using the TrackMate window: in the action panel (click on `Next` twice), select `capture overlay` and `Execute`.
+The resulting overlay can be saved by using the TrackMate window: From the `Display options`, click on `Next` twice to show the action panel, select the action `capture overlay` and `Execute`.
