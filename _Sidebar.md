@@ -13,4 +13,6 @@
   * [Position refinement](https://github.com/vanTeeffelenLab/ExTrack/wiki/Position-refinement)
 
 ## ExTrack with Fiji
-  - [ExTrack with Fiji](https://github.com/vanTeeffelenLab/ExTrack/wiki/ExTrack-with-Fiji)
+  - [ExTrack with Fiji](https://github.com/vanTeeffelenLab/ExTrack/wiki/Install-ExTrack-with-Fiji)
+  - [ExTrack with Fiji](https://github.com/vanTeeffelenLab/ExTrack/wiki/Getting-started-using-Fiji)
+  - [ExTrack with Fiji](https://github.com/vanTeeffelenLab/ExTrack/wiki/Example-data-set-using-Fiji)
