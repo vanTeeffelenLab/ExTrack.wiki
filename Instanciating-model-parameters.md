@@ -23,31 +23,27 @@ This method allows to specify for all parameters their expected value, if they h
 
 Arguments:
 
-- `nb_states`: number of states of the model.
+- `nb_states`: Number of states of the model.
 - `LocErr_type`: Type of localization errors which can be specified, unique/multiple localization error parameters, input localization error for each peak based on peaks, etc. See below for more information. 
-- `nb_dims`: number of spatial dimensions, only matters if LocErr_type == 2, which stands for independent localization error parameters for each dimension.
-- `LocErr_bounds`: list of minimal and maximal values allowed for localization error parameters. e.g. [0.005, 0.1]., The initial guess on LocErr will be the geometric mean of the boundaries if estimated_LocErr = None.
-- `D_max`: maximum diffusion coefficient allowed.
-- `Fractions_bounds`: list of minimum and maximum values for initial fractions.
+- `nb_dims`: Number of spatial dimensions, only matters if `LocErr_type = 2`, which stands for independent localization error parameters for each dimension.
+- `LocErr_bounds`: List of minimal and maximal values allowed for localization error parameters. e.g. `[0.005, 0.1]`., The initial guess on LocErr will be the geometric mean of the boundaries if `estimated_LocErr = None`.
+- `D_max`: Maximum diffusion coefficient allowed.
+- `Fractions_bounds`: List of minimum and maximum values for initial fractions.
 - `estimated_LocErr`: One can specify a list of initial guesses for localization error for each dimension. The list must contain 1 element if LocErr_type = 1, nb_dims elements if LocErr_type = 2 (for each dimension) or 2 elements if LocErr_type = 3 (the first element for x,y axes and the second for z axis).
-- `estimated_Ds`: list of estimated D (nb_states elements), D will be arbitrary interspaced from 0 to D_max if None, otherwise input 1D array/list of Ds for each state from state 0 to nb_states - 1.
-- `estimated_Fs`: list of estimated initial fractions (nb_states elements). Fractions will be initialized as equal if None (1/nb_states), otherwise input 1D array/list of fractions for each state from state 0 to nb_states - 1.
-- `estimated_transition_rates`: initial guess of the values for transition rate per step. can be a float (from 0 to 1), in this case all rates will be initialized with the same float value. Can also be a 1D array or list of transition rates from state i to j varying the i then the j, for instance [k01, k02, k10, k12, k20, k21] in case of a 3-state model. The number of elements must be nb_states * (nb_states -1).
+- `estimated_Ds`: List of estimated diffusion coefficients (nb_states elements), D will be arbitrary interspaced from `0` to `D_max` if `None`, otherwise input 1D array/list of Ds for each state from state `0` to `nb_states - 1`.
+- `estimated_Fs`: List of estimated initial fractions (nb_states elements). Fractions will be initialized as equal if `None` (1/nb_states), otherwise input 1D array/list of fractions for each state from state `0` to `nb_states - 1`.
+- `estimated_transition_rates`: Initial guess of the values for transition rate per step. can be a float (from 0 to 1), in this case all rates will be initialized with the same float value. Can also be a 1D array or list of transition rates from state i to j varying the i then the j, for instance `[k01, k02, k10, k12, k20, k21]` in case of a 3-state model. The number of elements must be `nb_states * (nb_states -1)`.
 - `slope_offsets_estimates`: If LocErr_type = 4, list of Initial guesses for the slope and offset where the peak-wise proxi for localization error input_LocErr is linked to the actual localization error such that: localization error = slope * input_LocErr + offset.
 )
 
 Output:
 
-- `params`: list of parameters to fit.
-
-## The `LocErr_type` argument:
-
-The `LocErr_type` argument allows to create a list of parameters that is most suited to the experiments: If `LocErr_type = None` Localization error will not be considered as a parameter and thus won't be fitted. In this specific case, the user will have to use `input_LocErr` in the fitting function to inform the model about localization error for each peak (See below). 
+- `params`: List of parameters to fit.
 
 - `LocErr_type = 1`: For a single localization error parameter, all spatial dimensions will use the same localization error.
-- `LocErr_type = 2`: For a localization error parameter for each dimension. Localization error parameter for dim i will be 'LocErr'+str(i).
+- `LocErr_type = 2`: For a localization error parameter for each dimension. Localization error parameter for dim $i$ will be `'LocErr'+str(i)`.
 - `LocErr_type = 3`: For a shared localization error for x and y dims (the 2 first dimensions) and another for z dimension. The z dimension has to be the 3rd in the input tracks.
-- `LocErr_type = 4`: Can be used when the user has a measurement of the peak quality which is not exactly the localization error. It will draw an affine relationship between localization error according to ExTrack and the peak-wise input specified with input_LocErr (an estimate of localization error/quality of peak/signal to noise ratio, etc).
+- `LocErr_type = 4`: Can be used when the user has a measurement of the peak quality which is not exactly the localization error. It will draw an affine relationship between localization error according to ExTrack and the peak-wise input specified with `input_LocErr` (an estimate of localization error/quality of peak/signal to noise ratio, etc).
 - `LocErr_type = None`: For no localization error fits, localization error is then directly assumed from a prior peak-wise estimate of localization error specified in input_LocErr.
 
 See https://github.com/vanTeeffelenLab/ExTrack/blob/main/Tutorials/Fitting_methods.ipynb or https://github.com/vanTeeffelenLab/ExTrack/blob/main/Tutorials/Tutorial_ExTrack.ipynb for examples on how to load tracks and localization errors on the right format.
