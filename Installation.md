@@ -27,25 +27,7 @@ We then need to install the ExTrack package in our virtual environment pyExTrack
 
 if the installation from pip cannot be used for a reason, one can install the package from the GitHub repository instead:
 
-### From Unix/Mac:
-
-`sudo apt install git` (if git is not installed).
-
-`git clone https://github.com/vanTeeffelenLab/ExTrack.git`
-
-`cd ExTrack`
-
-`sudo python setup.py install`
-
-### From Windows using anaconda prompt:
-
-`git` needs to be installed if not already installed (https://github.com/git-guides/install-git).
-
-`git clone https://github.com/vanTeeffelenLab/ExTrack.git`. One can also just manually download the package if git is not install.
-
-`cd ExTrack-python3`
-
-`python setup.py install` from the ExTrack directory.
+python -m pip install git+https://github.com/vanTeeffelenLab/ExTrack.git
 
 # Installing jupyter notebook
 
