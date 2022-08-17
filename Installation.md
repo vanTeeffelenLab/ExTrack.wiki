@@ -31,7 +31,7 @@ if the installation from pip cannot be used for a reason, one can install the pa
 
 `sudo apt install git` (if git is not installed).
 
-`git clone https://github.com/FrancoisSimon/ExTrack-python3.git`
+`git clone https://github.com/vanTeeffelenLab/ExTrack.git`
 
 `cd ExTrack`
 
@@ -41,7 +41,7 @@ if the installation from pip cannot be used for a reason, one can install the pa
 
 `git` needs to be installed if not already installed (https://github.com/git-guides/install-git).
 
-`git clone https://github.com/FrancoisSimon/ExTrack-python3.git` One can also just manually download the package if git is not install.
+`git clone https://github.com/vanTeeffelenLab/ExTrack.git`. One can also just manually download the package if git is not install.
 
 `cd ExTrack-python3`
 
@@ -55,8 +55,11 @@ Then you can install jupyter notebook in the ExTrack environment:
 
 `conda install jupyter notebook`
 
-Once installed, you can open a jupyter notebook with the command `jupyter notebook`.
+Once installed, you can open a jupyter notebook with the command `jupyter notebook` (make sure you use this command from the pyExTrack environment as descrived above).
 
+# Following the ExTrack Tutorial
+
+In order to follow the ExTrack tutorial you need to download and unzip the ExTrack folder if this has not been already done. You can do this by using the command `git clone https://github.com/vanTeeffelenLab/ExTrack.git` or by manual download from the source code page
 
 
 
