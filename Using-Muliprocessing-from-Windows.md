@@ -27,11 +27,11 @@ NB: On WSL, the User files can be accessed thanks to the path `/mnt/c/Users/user
 The script automated_fitting.py aims to analyse multiple replicates, each composed from multiple movies. To do so, we need a folder than contains one or several folders that each represent one replicate and which contain one or multiple files (Each file representing one movie). The zip file https://github.com/vanTeeffelenLab/ExTrack/blob/main/Tutorials/dataset.zip contains such a folder. Unzip it to run the analysis on this folder.
 The folder dataset contains two folders: Exp1 and Exp2 which contain xml files. Therefore, automated_fitting.py read them using the ExTrack xml reader read_trackmate_xml. This reader can be replaced by another reader such as a scv reader of instance. See the tutorial Tutorials/Tutorial_ExTrack.ipynb for more information on the other readers.
 
-In order to run the script on the example data set, you need to use a text editor to modify the path of your data set (variable `datafolder`) and your save directory `SAVEDIR` (lines 9 and 10).
+In order to run the script on the example data set, you need to use a text editor to modify the path of your data set (variable `datafolder`) and your save directory `SAVEDIR`.
 
-`datafolder = '/mnt/c/Users/username/path/dataset'
+`datafolder = '/mnt/c/Users/username/path/dataset'` (line 9).
 
-SAVEDIR = '/mnt/c/Users/username/path/Res'`
+`SAVEDIR = '/mnt/c/Users/username/path/Res'` (line 10).
 
 Once this is done you can run the script using:
 `python3 /mnt/c/Users/username/path/automated_fitting.py`
