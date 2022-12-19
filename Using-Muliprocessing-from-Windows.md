@@ -30,6 +30,7 @@ The folder dataset contains two folders: Exp1 and Exp2 which contain xml files. 
 In order to run the script on the example data set, you need to use a text editor to modify the path of your data set (variable `datafolder`) and your save directory `SAVEDIR` (lines 9 and 10).
 
 `datafolder = '/mnt/c/Users/username/path/dataset'
+
 SAVEDIR = '/mnt/c/Users/username/path/Res'`
 
 Once this is done you can run the script using:
