@@ -18,7 +18,7 @@ Install the dependencies:
 Install ExTrack:
 `pip install extrack`
 
-# Using ExTrack
+# Using ExTrack on WSL
 
 Once ExTrack has been installed, one can run a script to perform the parameter fitting. To do so, copy/past the file https://github.com/vanTeeffelenLab/ExTrack/blob/main/Tutorials/automated_fitting.py to a suitable working directory.
 
