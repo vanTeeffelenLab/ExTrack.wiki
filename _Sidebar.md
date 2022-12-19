@@ -11,6 +11,8 @@
   * [Probabilistic state annotation](https://github.com/vanTeeffelenLab/ExTrack/wiki/Probabilistic-state-annotation)
   * [Histograms of state duration](https://github.com/vanTeeffelenLab/ExTrack/wiki/Histograms-of-state-duration)
   * [Position refinement](https://github.com/vanTeeffelenLab/ExTrack/wiki/Position-refinement)
+  * [Muliprocessing from Windows](https://github.com/vanTeeffelenLab/ExTrack/wiki/Muliprocessing-from-Windows)
+
 
 ## ExTrack with Fiji
   - [Installation](https://github.com/vanTeeffelenLab/ExTrack/wiki/Install-ExTrack-with-Fiji)
