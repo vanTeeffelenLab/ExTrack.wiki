@@ -6,5 +6,7 @@ Muliprocessing can be used from windows (10 or more) using WSL. WSL allows to ru
 On the Ubuntu terminal, update ubuntu and install pip:
 
 `sudo apt update`
+
 `sudo apt upgrade` (press Y for yes)
+
 `sudo apt install python3-pip`
