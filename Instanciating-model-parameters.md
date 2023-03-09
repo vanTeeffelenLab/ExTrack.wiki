@@ -1,4 +1,6 @@
-As we will see in this section, parameters can vary depending on the aims or the experimenter and the available data. Notably, one can treat localization error as a parameter (for all dimensions or for each dimension) or as an input for each time point of each track previously computed based on peak shape. These can be done
+As we will see in this section, parameters can vary depending on the aims or the experimenter and the available data. Notably, one can treat localization error as a parameter (for all dimensions or for each dimension) or as an input for each time point of each track previously computed based on peak shape. 
+
+We have implemented 2 functions to generate the `params` object that is required for our model (`lmfit`): `extrack.tracking.get_params`, `extrack.tracking.generate_params`). The 2 functions can be used interchangeably but `extrack.tracking.generate_params` is likely more user-friendly as it does not require to explicitely setup each parameter (and their minimum/maximum/variation) explicitely.
 
 ## Using `extrack.tracking.get_params`:
 
@@ -52,12 +54,12 @@ See https://github.com/vanTeeffelenLab/ExTrack/blob/main/Tutorials/Fitting_metho
 
 ## Parameter dependencies:
 
-If the experimenter aims to put constraints on the parameter, the `params` object can be modified at will.
+If the experimenter aims to put constraints on the parameter, the object `params` can be modified at will.
 
 `params['LocErr'].value = 0.02` allows to change the initial value of the localization error.
 
 `params['LocErr'].vary = False` for instance allows to fix the localization error to its initial value.
 
-`params.add(name = 'D1', expr = 'D0')` allows `D1` and `D0` to share the same value. The argument expr allows to fix parameter as a function of the other parameters according to the mathematical expression contained in the string. 
+`params.add(name = 'D1', expr = 'D0')` allows `D1` and `D0` to share the same value. The argument `expr` allows to fix parameter as a function of the other parameters according to the mathematical expression contained in the string. 
 
 
