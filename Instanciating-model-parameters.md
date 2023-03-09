@@ -40,6 +40,8 @@ Output:
 
 - `params`: List of parameters to fit.
 
+## Localization error format:
+
 - `LocErr_type = 1`: For a single localization error parameter, all spatial dimensions will use the same localization error.
 - `LocErr_type = 2`: For a localization error parameter for each dimension. Localization error parameter for dim $i$ will be `'LocErr'+str(i)`.
 - `LocErr_type = 3`: For a shared localization error for x and y dims (the 2 first dimensions) and another for z dimension. The z dimension has to be the 3rd in the input tracks.
