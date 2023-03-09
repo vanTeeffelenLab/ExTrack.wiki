@@ -9,7 +9,7 @@ The output `params` object contains information about the different parameters t
 - `LocErr`: localization error (standard deviation of the probability density function of the observed positions given the real positions).
 - `Di`: diffusion coefficient of state `i`.
 - `Fi`: Initial fraction of state `i` (fraction of track that start in state `i`).
-- `pij`: transition rate from state `i` to state `j` in $Δt^{-1}$.
+- `pij`: transition rate per step from state `i` to state `j` (in Δ$t^{-1}$ with Δ$t$ the time in between subsequent images). `pij` can be multiplied by Δ$t^{-1}$ to obtain the corresponding transition rate per second.
 
 ## Using `extrack.tracking.get_params`:
 
