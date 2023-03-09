@@ -53,8 +53,11 @@ See https://github.com/vanTeeffelenLab/ExTrack/blob/main/Tutorials/Fitting_metho
 ## Parameter dependencies:
 
 If the experimenter aims to put constraints on the parameter, the `params` object can be modified at will.
+
 `params['LocErr'].value = 0.02` allows to change the initial value of the localization error.
+
 `params['LocErr'].vary = False` for instance allows to fix the localization error to its initial value.
+
 `params.add(name = 'D1', expr = 'D0')` allows `D1` and `D0` to share the same value. The argument expr allows to fix parameter as a function of the other parameters according to the mathematical expression contained in the string. 
 
 
