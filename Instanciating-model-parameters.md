@@ -1,6 +1,8 @@
 As we will see in this section, parameters can vary depending on the aims or the experimenter and the available data. Notably, one can treat localization error as a parameter (for all dimensions or for each dimension) or as an input for each time point of each track previously computed based on peak shape. 
 
-We have implemented 2 functions to generate the `params` object that is required for our model (`lmfit`): `extrack.tracking.get_params`, `extrack.tracking.generate_params`). The 2 functions can be used interchangeably but `extrack.tracking.generate_params` is likely more user-friendly as it does not require to explicitely setup each parameter (and their minimum/maximum/variation) explicitely.
+We have implemented 2 functions to generate the `params` object that is required for our model (`lmfit`): `extrack.tracking.get_params`, `extrack.tracking.generate_params`).
+
+The 2 functions can be used interchangeably but the second function `extrack.tracking.generate_params` is likely more user-friendly as it does not require to explicitly setup each parameter (and their minimum/maximum/variation).
 
 ## Using `extrack.tracking.get_params`:
 
