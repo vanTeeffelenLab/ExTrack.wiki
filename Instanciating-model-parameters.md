@@ -4,6 +4,13 @@ We have implemented 2 functions to generate the `params` object that is required
 
 The 2 functions can be used interchangeably but the second function `extrack.tracking.generate_params` is likely more user-friendly as it does not require to explicitly setup each parameter (and their minimum/maximum/variation).
 
+The output `params` object contains information about the different parameters that the model will try to fit. 
+
+- `LocErr`: localization error (standard deviation of the probability density function of the observed positions given the real positions).
+- `Di`: diffusion coefficient of state `i`.
+- `Fi`: Initial fraction of state `i` (fraction of track that start in state `i`).
+- `pij`: transition rate from state `i` to state `j` in $Δt^{-1}$.
+
 ## Using `extrack.tracking.get_params`:
 
 ``` python
