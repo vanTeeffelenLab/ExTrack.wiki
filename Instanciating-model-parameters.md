@@ -49,3 +49,12 @@ Output:
 - `LocErr_type = None`: For no localization error fits, localization error is then directly assumed from a prior peak-wise estimate of localization error specified in input_LocErr.
 
 See https://github.com/vanTeeffelenLab/ExTrack/blob/main/Tutorials/Fitting_methods.ipynb or https://github.com/vanTeeffelenLab/ExTrack/blob/main/Tutorials/Tutorial_ExTrack.ipynb for examples on how to load tracks and localization errors on the right format.
+
+## Parameter dependencies:
+
+If the experimenter aims to put constraints on the parameter, the `params` object can be modified at will.
+`params['LocErr'].value = 0.02` allows to change the initial value of the localization error.
+`params['LocErr'].vary = False` for instance allows to fix the localization error to its initial value.
+`params.add(name = 'D1', expr = 'D0')` allows `D1` and `D0` to share the same value. The argument expr allows to fix parameter as a function of the other parameters according to the mathematical expression contained in the string. 
+
+
