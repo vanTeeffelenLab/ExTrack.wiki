@@ -14,5 +14,5 @@ ExTrack is a method to determine kinetics of particles able to transition betwee
  
 # How to cite ExTrack
 
-to be seen when available in bioaRxiv
+https://doi.org/10.1083/jcb.202208059
 
