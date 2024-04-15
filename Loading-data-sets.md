@@ -7,7 +7,7 @@ If files are saved from trackmate using the trackmate xml format, load tracks wi
 ### Function `extrack.readers.read_trackmate_xml`
 
 Arguments:
-- `path`: path to the data in the trackmate xml format.
+- `path`: path to the file to read.
 - `lengths`: track lengths considered (default value = np.arange(5,40)).
 - `dist_th`: maximal distance between consecutive time points (default value = 0.5).
 - `frames_boundaries `: list of first and last frames to consider (default value = 0).
