@@ -1,7 +1,7 @@
 # Installation
 
-First, If not already done, Install Fiji from https://imagej.net/software/fiji/ 
-update Fiji by `choosing Help` > `Update`
+First, If not already done, Install Fiji from https://imagej.net/software/fiji/,
+update Fiji by `choosing Help` > `Update`.
 
 Wait for the updates and choose apply changes.
 
