@@ -1,3 +1,6 @@
+# Disclaimer
+The Fiji version of ExTrack only works for 2-state models and tend to not work due to overflow reasons when long tracks are analyzed. As a result, fitting tracks more than 50 time points might result in the apparition of NaNs (Not a Number) values. We recommend to use the python version rather than the Fiji version.
+
 # Installation
 
 First, If not already done, Install Fiji from https://imagej.net/software/fiji/,
