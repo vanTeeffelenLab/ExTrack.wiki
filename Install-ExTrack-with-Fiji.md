@@ -1,5 +1,5 @@
 # Disclaimer
-The Fiji version of ExTrack only works for 2-state models and tend to not work due to overflow reasons when long tracks are analyzed. As a result, fitting tracks more than 50 time points might result in the apparition of NaNs (Not a Number) values. We recommend to use the python version rather than the Fiji version.
+The Fiji version of ExTrack only works for 2-state models and tend to not work due to overflow reasons when long tracks are analyzed. As a result, fitting tracks more than 50 time points might result in the apparition of NaNs (Not a Number) values. A workaround for this is to only consider tracks of at least 3 time points and with a maximum of 50 time points. If NaNs still occur, setting reasonable initial guesses of the model parameters would most likely solve the issue. The python version does not have these issues.
 
 # Installation
 
