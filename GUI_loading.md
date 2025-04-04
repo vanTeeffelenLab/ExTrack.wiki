@@ -43,6 +43,14 @@ ExTrack offers 3 options to deal with localization error:
 The state labeling and the position refinement tools save their results in a csv file. If you want to pass additional columns from the original csv file to the resulting csv file, add the names of the columns to keep. If you want to save more than one column, add the different column names separated by commas **without spaces** (example: MEAN_INTENSITY_CH1,MEDIAN_INTENSITY_CH1).
 ![image](https://github.com/user-attachments/assets/84b25baa-7907-426a-b1e6-5d5fc590d9cd)
 
+## Next
+
+When all the data information and analysis parameters are entered, click on the `Next` button.
+
+# loading time
+
+If the csv files contain many tracks, the loading process may take some time (1 min).
+
 
 
 
