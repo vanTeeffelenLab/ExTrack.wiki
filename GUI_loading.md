@@ -25,10 +25,10 @@ If set to yes, this will remove the tracks that possess no displacements. In Tra
 
 # Analysis types
 Extrack enables the user to perform 4 types of data analysis:
-* Model Fitting
-* State labeling
-* State lifetime histograms
-* Position refinement
+* Model Fitting: Fit a model to the dataset to estimate the parameters that best represent the data.
+* State labeling: For a given model and set of parameters, provides the probabilities of each peaks (each time point of each track) to be in the different states.
+* State lifetime histograms: Provides the lifetime distributions for each state. 
+* Position refinement: Provide better estimate of the positions (and refined errors) of tracks at time steps where the particle is immobile or slowly diffusive without affecting the estimate of fast diffusive particles to optain the best tade-off between spatial and temporal resolutions. 
 
 ## Type of localization error
 
@@ -39,11 +39,10 @@ ExTrack offers 3 options to deal with localization error:
 * Imputing a quality metric: This option requires to provide a quality metric for each peak based on the image. That metric must be proportional to the intensity of the peak (and around 0 for background). The name of the column that provides the quality metric must be informed on the right box.
 ![image](https://github.com/user-attachments/assets/f57d27b5-ac51-4d23-8d37-8651154e5575)
 
- The easiest to implement is the option
+## Additional metrics
+The state labeling and the position refinement tools save their results in a csv file. If you want to pass additional columns from the original csv file to the resulting csv file, add the names of the columns to keep. If you want to save more than one column, add the different column names separated by commas **without spaces** (example: MEAN_INTENSITY_CH1,MEDIAN_INTENSITY_CH1).
+![image](https://github.com/user-attachments/assets/84b25baa-7907-426a-b1e6-5d5fc590d9cd)
 
-The first step when analysing a new dataset is to fit the model to the dataset. 
-to determine the parameters
-The first analysis to run is the fitting 
 
 
 
