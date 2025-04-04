@@ -12,10 +12,10 @@ NB: The browser can only select files. Therefor, copy/pasting is the most strait
 ExTrack requires tracking data as inputs. ExTrack_GUI more specifically uses comma separated values (.csv) format so the first step is to convert your data into this format if that is not already done. In this format, the first line must specify the names of the columns and each of the following lines represent informations on one peak detection. A minimum of 4 lines are required: the x position of the peak, the y position of the peak, the frame of the peak and the track ID (an integer number that is specific to the track that the peak belongs to).
 
 ## Track length
-The user must inform the minimum and maximum lengths of tracks to consider. Tracks with less peaks than the minimum length will not be selected and tracks with more peaks than the maximum length will be cut to their first positions (maximum length).
+The user must inform the minimum and maximum lengths of tracks to consider. Tracks with less peaks than the minimum length will not be selected and tracks with more peaks than the maximum length will be cut to their first positions (maximum length). The computation time of the fitting analysis is proportional to the number of track lengths so limiting the track length to a fixed number can considerably speed up the fitting (especially on windows where parallelization is not possible). However, to avoid the defocalization bias, it is best to select the widest range of track lengths as possible (example tracks of length 3 to 50 if the average track length is 10). 
 
 ## Column header names
-The default names for the 4 required columns is POSITION_X, POSITION_Y, FRAME and TRACK_ID but these names can be changed by modifying then in their respective boxes in the line `headers`.
+The default names for the 4 required columns is POSITION_X, POSITION_Y, FRAME and TRACK_ID but these names can be changed by modifying them in their respective boxes in the line `headers`.
 
 ## Maximum distance
 This parameter allows the user to get ride of tracks with unexpectedly large displacements (step-wise displacements larger than the maximum distance). Set it to a large number if you do not not want to filter out any tracks.
