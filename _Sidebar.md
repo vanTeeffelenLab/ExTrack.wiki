@@ -21,8 +21,9 @@
 
 ## ExTrack stand-alone graphical interface
   * [Installation](https://github.com/vanTeeffelenLab/ExTrack/wiki/Installation_GUI)
-  * [Loading tracks](https://github.com/vanTeeffelenLab/ExTrack/wiki/GUI_loading)
+  * [Loading tracks and chosing the type of analysis](https://github.com/vanTeeffelenLab/ExTrack/wiki/GUI_loading)
   * [Fitting the model parameters](https://github.com/vanTeeffelenLab/ExTrack/wiki/GUI_fitting)
   * [Labeling states](https://github.com/vanTeeffelenLab/ExTrack/wiki/GUI_labeling)
   * [State-duration histograms](https://github.com/vanTeeffelenLab/ExTrack/wiki/GUI_histograms)
   * [Position refinement](https://github.com/vanTeeffelenLab/ExTrack/wiki/GUI_refinement)
+  * [Parameter window](https://github.com/vanTeeffelenLab/ExTrack/wiki/GUI_parameters)
