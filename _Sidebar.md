@@ -18,3 +18,11 @@
   - [Installation](https://github.com/vanTeeffelenLab/ExTrack/wiki/Install-ExTrack-with-Fiji)
   - [Getting started](https://github.com/vanTeeffelenLab/ExTrack/wiki/Getting-started-using-Fiji)
   - [Example data set](https://github.com/vanTeeffelenLab/ExTrack/wiki/Example-data-set-using-Fiji)
+
+## ExTrack stand-alone graphical interface
+  * [Installation](https://github.com/vanTeeffelenLab/ExTrack/wiki/Installation_GUI)
+  * [Loading tracks](https://github.com/vanTeeffelenLab/ExTrack/wiki/GUI_loading)
+  * [Fitting the model parameters](https://github.com/vanTeeffelenLab/ExTrack/wiki/GUI_fitting)
+  * [Labeling states](https://github.com/vanTeeffelenLab/ExTrack/wiki/GUI_labeling)
+  * [State-duration histograms](https://github.com/vanTeeffelenLab/ExTrack/wiki/GUI_histograms)
+  * [Position refinement](https://github.com/vanTeeffelenLab/ExTrack/wiki/GUI_refinement)
