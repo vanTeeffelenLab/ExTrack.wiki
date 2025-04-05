@@ -3,7 +3,7 @@ To perform state predictions, we first need to determine the model parameters. T
 # State predictions
 
 When chosing state labeling, clicking on `Next` will open the labeling window:
-![image](https://github.com/user-attachments/assets/d5965ba4-81cb-4a74-9688-d064fcfeb10c)
+![image](https://github.com/user-attachments/assets/5fa24cd5-8f86-4e8d-afbd-b81c29a1eb9b)
 
 ## Number of states and model parameters
 The number of states and model parameters can be informed manually or by a prior fitting step. 
