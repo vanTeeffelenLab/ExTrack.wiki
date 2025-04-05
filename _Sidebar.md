@@ -13,7 +13,6 @@
   * [Position refinement](https://github.com/vanTeeffelenLab/ExTrack/wiki/Position-refinement)
   * [Muliprocessing from Windows](https://github.com/vanTeeffelenLab/ExTrack/wiki/Muliprocessing-from-Windows)
 
-
 ## ExTrack with Fiji
   - [Installation](https://github.com/vanTeeffelenLab/ExTrack/wiki/Install-ExTrack-with-Fiji)
   - [Getting started](https://github.com/vanTeeffelenLab/ExTrack/wiki/Getting-started-using-Fiji)
