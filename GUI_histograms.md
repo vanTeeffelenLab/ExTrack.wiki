@@ -28,6 +28,8 @@ Dept of field of the sample. This metric can be important to quantify the probab
 ## Plot lifetime histograms
 
 If yes plot the lifetime histograms in linear scale and in log scale. The log scale is particularly useful to detect non-Markovian lifetimes. Indeed, the lifetime shows an exponential decay if Markovian which appears linear in log scale. Non-linear behaviors in log scale indicate non-Markovian lifetimes. A pattern that can often be detect is a mixture of linear behaviors that either results into a bimodal curve or into an heavy-tailed curve. If a state shows a biomodal lifetime curve, that most likely indicates sub-populations of the state. The kinetics of each sub-state might be obtained by adding a state or by quantifying it from the slop of the histogram curve.
+![image](https://github.com/user-attachments/assets/11133fcf-4393-4cce-bd6b-3ece1b009764)
+In this graph obtained from a single movie, the curves are little smooth which indicates that the number of tracks is too low to provide very reliable lifetimes histograms. However, the immobile state (state 0) seem to show a bimodal behavior with a more important off-rate from 0 to 0.5 seconds and a reduced off-rate after 0.5 seconds. This trend needs to be confirmed by increasing the number of tracks used to produce the lifetime histogram. That can be done by acquiring several movies for each replicates. Observing such trend over multiple biological replicates would solidify these conclusions.
 
 ## Save path
 
