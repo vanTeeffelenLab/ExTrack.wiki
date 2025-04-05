@@ -3,7 +3,7 @@ To perform state predictions, we first need to determine the model parameters. T
 # State predictions
 
 When chosing state labeling, clicking on `Next` will open the labeling window:
-![image](https://github.com/user-attachments/assets/5fa24cd5-8f86-4e8d-afbd-b81c29a1eb9b)
+![image](https://github.com/user-attachments/assets/fb8cf4f9-57dc-4462-86e4-e044498b5a5a)
 
 ## Number of states and model parameters
 The number of states and model parameters can be informed manually or by a prior fitting step. 
@@ -25,6 +25,11 @@ Maximum number of sequences of states to consider. If that number is reached, Ex
 ## Depth of field
 
 Dept of field of the sample. This metric can be important to quantify the probability of tracks to leave the field of view and to therefor avoid the defocalization bias. This parameter assums wide field (or HALO) illumination that allows cytoplasmice tracks to leave from the top or bottom of the depth of field. If you are imaging in TIRF, correct the field of view by multiplying it by 0.7. If you are imaging particles that never leave the depth of field, put a high number (example: 100 * sqrt(2*D*time step)). If you are imaging membrane proteins, you can try to estimate the distance that a particle needs to cross to leave the field of view. If the depth of field is unknown, you can simply put an high value and ignore it. The best way to avoid the defocalization bias is to consider a maximum of track lengths (examples tracks of length 3 to 50).
+
+## Plot labeled tracks
+
+Plot a random set of tracks labeled with their state probabilities. If two states, red corespond to tracks identified to be in the least diffusive state with a probability of 100% while blue correspond to tracks identified in the most diffusive state with a probability of 100%. If three or more states the colors of the different states are distributed in a rgb colormap. Intermediate colors represent intermediate probabilities.
+![image](https://github.com/user-attachments/assets/ad45d201-1968-4270-a828-65d60c05999b)
 
 ## Save path
 
