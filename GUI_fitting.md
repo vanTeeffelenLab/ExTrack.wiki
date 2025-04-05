@@ -22,7 +22,7 @@ Threshold for which similar sequences of states are merged. Increasing the thres
 
 ## Maximum number of sequences
 
-Maximum number of sequences of states to consider. If that number is reached, ExTrack will increase the threshold to keep a number of sequences close to that number.
+Maximum number of sequences of states to consider. If that number is reached, ExTrack will increase the threshold to keep a number of sequences close to that number. Increasing that number improves the quality of the fit at the expense of speed.
 
 ## Depth of field
 
