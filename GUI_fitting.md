@@ -22,7 +22,7 @@ Threshold for which similar sequences of states are merged. Increasing the thres
 
 ## Maximum number of sequences
 
-Maximum number of sequences of states to consider. If that number is reached, ExTrack will increase the threshold to keep a number of sequences close to that number. Increasing that number improves the quality of the fit.
+Maximum number of sequences of states to consider. If that number is reached, ExTrack will increase the threshold to keep a number of sequences close to that number.
 
 ## Depth of field
 
@@ -34,4 +34,5 @@ The fitting model may sometimes stop before the full convergence especially if t
 
 ## Save path
 
-Save path for the tracks labeled with their state predictions. Format: csv with lines that represent individual peaks.
+Save path for the estimated model parameters. `F0`, F1`, Fi` correspond to the probability that a given track starts in the state _i_. This can be different from the actual fractions of particles in state _i_ due to the effect of the defocalization bias. A better estimate of the actual fraction of each state is provided by the `equilibrium_Fi`. The latter is the fraction at equilibrium considering the transition rates of the model.
+The values `pij` correspond to the probability to transition from state `i` to state `j` per step. The corresponding transition rates per second can be computed by dividing `pij` by the time between subsequent frames.
